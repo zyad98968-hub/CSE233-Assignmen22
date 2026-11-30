@@ -1,0 +1,2 @@
+target_name: source_file.c
+<TAB>gcc source_file.c -o target_name
